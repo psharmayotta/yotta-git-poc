@@ -1,0 +1,22 @@
+{
+  "name": "electronics-e-commerce",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "next": "15.0.0",
+    "react": "17.0.2",
+    "react-dom": "17.0.2",
+    "tailwindcss": "^2.2.19",
+    "postcss": "^8.4.6",
+    "autoprefixer": "^10.4.5"
+  },
+  "devDependencies": {
+    "@types/react": "^17.0.2",
+    "@types/node": "^14.14.37"
+  }
+}
